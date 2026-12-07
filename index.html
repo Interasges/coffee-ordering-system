@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Inari Coffee</title>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/logo.png" alt="inari brand" class="logo">
+            <div class="brand-text">
+                <h1>Inari Coffee</h1>
+                <p>A blink of inspiration.</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Take a sip and energize in a flash!</h2>
+            <p>Inari Coffee is a place to calm your mind and soul.</p>
+            <a href="#order" class="btn-order">Order Now!</a>
+        </section>
+
+        <section class="order-form" id="order">
+            <h2>Order Your Coffee</h2>
+            <p>Create your perfect blend and place your order with the form below.</p>
+
+            <form id="coffee-form">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" placeholder="Enter your name." name="name">
+                
+                <label for="coffee-type">Coffee Type:</label>
+                <select id="coffee-type" name="coffee">
+                    <option value="">Select your coffee</option>
+                    <option value="Americano">Americano</option>
+                    <option value="Cappucino">Cappucino</option>
+                    <option value="Latte">Latte</option>
+                    <option value="Matcha">Matcha</option>
+                </select>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="size">Size:</label>
+                        <select id="size" name="size">
+                            <option value="">Select size</option>
+                            <option value="Small">Small</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Large">Large</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" name="quantity" min="1" value="1">
+                    </div>
+                </div>
+                <fieldset>
+                    <legend>Hot or Cold:</legend>
+                    <input type="radio" id="hot" name="temperature" value="Hot">
+                    <label for="hot">Hot</label>
+                    <input type="radio" id="cold" name="temperature" value="Cold">
+                    <label for="cold">Cold</label>
+                </fieldset>
+
+                <label for="preferences">Additional Preferences:</label>
+                <textarea id="preferences" name="preferences" placeholder="e.g., less sugar, more milk."></textarea>
+
+                <button type="submit" id="btn-submit">Place Order</button>
+
+                <p id="error-message"></p>
+                <p id="confirmation-message"></p>
+
+                <div id="order-details" hidden>
+                    <h3>Order Details</h3>
+
+                    <p><strong>Order:</strong> <span id="detail-coffee"></span></p>
+                    <p><strong>Size:</strong> <span id="detail-size"></span></p>
+                    <p><strong>Quantity:</strong> <span id="detail-quantity"></span></p>
+                    <p><strong>Hot or Cold:</strong> <span id="detail-temperature"></span></p>
+
+                    <div id="detail-preferences-container" hidden>
+                        <p><strong>Additional Preferences:</strong> <span id="detail-preferences"></span></p>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Inari Coffee</h3>
+        <p>&copy; 2026 Inari Coffee. All rights reserved.</p>
+    </footer>
+</body>
+</html>
